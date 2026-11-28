@@ -1,0 +1,34 @@
+Nome		  Média    Situação
+----------------------------------------
+Ana Silva           8.2    APROVADO
+Carlos Souza        5.2    RECUPERAÇÃO
+Beatriz Lima        9.5    APROVADO
+João Santos         6.8    RECUPERAÇÃO
+Mariana Oliveira    8.0    APROVADO
+Pedro Henrique      5.2    RECUPERAÇÃO
+Lucas Almeida       9.0    APROVADO
+Gabriel Ferreira    4.2    RECUPERAÇÃO
+Julia Costa         8.5    APROVADO
+Fernando Rocha      6.5    RECUPERAÇÃO
+Camila Rodrigues    7.5    APROVADO
+Rafael Martins      6.0    RECUPERAÇÃO
+Larissa Barbosa     9.0    APROVADO
+Matheus Ribeiro     5.0    RECUPERAÇÃO
+Amanda Carvalho     8.0    APROVADO
+Thiago Gomes        6.5    RECUPERAÇÃO
+Isabela Araújo      9.5    APROVADO
+Bruno Cardoso       5.2    RECUPERAÇÃO
+Letícia Mendonça    8.0    APROVADO
+Diego Castro        4.0    RECUPERAÇÃO
+Vanessa Fernandes   8.5    APROVADO
+Rodrigo Teixeira    6.2    RECUPERAÇÃO
+Patricia Nogueira   9.2    APROVADO
+Guilherme Correia   5.0    RECUPERAÇÃO
+Aline Monteiro      7.5    APROVADO
+Vinícius Duarte     8.2    APROVADO
+Bianca Farias       4.5    RECUPERAÇÃO
+Eduardo Ramos       9.5    APROVADO
+Natália Moura       7.0    APROVADO
+Marcelo Cavalcanti  5.5    RECUPERAÇÃO
+----------------------------------------
+MÉDIA GERAL --> 7.0
