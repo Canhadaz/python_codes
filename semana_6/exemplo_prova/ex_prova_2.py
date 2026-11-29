@@ -86,13 +86,15 @@ def main():
     notas = []
 
     with open(ARQUIVO, "r", encoding="utf-8", newline="") as arq:
-        leitor = csv.DictReader(arq)
+        leitor = list(csv.reader(arq))
 
-        for linha in leitor:
-            nomes.append(linha["nome"])
+        for linha in range(1, len(leitor)):
+            nomes.append(leitor[linha][0])
 
-            nota = linha["notas"].strip("[]").split(",")
-            nota = [float(n) for n in nota]
+            nota = leitor[linha][1].strip("[]").split(",")
+            
+            for i in range(len(nota)):
+                nota[i] = float(nota[i])
 
             notas.append(nota)
 
